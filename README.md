@@ -66,7 +66,7 @@ flowchart LR
 ## Project Structure
 
 ```
-Driver-Distraction-Detection-System/
+driver-distraction-detection/
 └── notebooks/
     ├── 01_dataset_preparation.ipynb                    # Milestone 1: data engineering & EDA
     ├── 02_mobilevit_training.ipynb                     # Milestone 2: MobileViT-XXS baseline training
